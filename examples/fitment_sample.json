@@ -1,0 +1,21 @@
+[
+  {
+    "part_number": "SYN-100",
+    "vehicle": {"year": 2021, "make": "Honda", "model": "CB500F"},
+    "claim_status": "manufacturer_listed",
+    "evidence": [
+      {
+        "source": "Synthetic documentation example",
+        "reference": "https://example.invalid/fictional-catalog-entry",
+        "retrieved_on": "2026-01-01",
+        "note": "Fictional entry; demonstrates provenance fields only."
+      }
+    ]
+  },
+  {
+    "part_number": "SYN-200",
+    "vehicle": {"year": 2021, "make": "Honda", "model": "CB500F"},
+    "claim_status": "unverified",
+    "evidence": []
+  }
+]
