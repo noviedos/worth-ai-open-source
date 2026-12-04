@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "worth-ai-open-source"
+version = "0.1.0"
+description = "Transparent starter tools for motorcycle aftermarket fitment research"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+authors = [{name = "Worth AI Contributors"}]
+
+[project.scripts]
+worth-fitment = "worth_ai_open_source.__main__:main"
